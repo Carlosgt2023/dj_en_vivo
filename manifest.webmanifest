@@ -1,0 +1,13 @@
+{
+  "name": "ALISON XV — DJ Digital",
+  "short_name": "ALISON XV DJ",
+  "description": "Consola DJ local para los XV años de Alison",
+  "lang": "es-GT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#120d11",
+  "theme_color": "#e58aa8",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
